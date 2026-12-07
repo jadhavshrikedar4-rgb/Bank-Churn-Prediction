@@ -1,0 +1,22 @@
+{
+  "rows": 10000,
+  "columns": 14,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "exited": 2037,
+  "retained": 7963,
+  "churn_rate": 0.2037,
+  "year_values": [
+    2025
+  ],
+  "churn_by_geography": {
+    "France": 0.16154766653370561,
+    "Germany": 0.32443204463929853,
+    "Spain": 0.1667339523617279
+  },
+  "churn_by_gender": {
+    "Female": 0.2507153863086066,
+    "Male": 0.16455928165658787
+  }
+}

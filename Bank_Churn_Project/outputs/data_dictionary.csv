@@ -1,0 +1,15 @@
+Column,Description,Treatment
+Year,Record year,Excluded: constant
+CustomerId,Customer identifier,Excluded: identifier
+Surname,Customer surname,Excluded: personal identifier
+CreditScore,Customer credit score,Predictor
+Geography,Customer geography,Predictor
+Gender,Customer gender,Predictor
+Age,Customer age,Predictor
+Tenure,Years with bank,Predictor
+Balance,Account balance,Predictor
+NumOfProducts,Number of products,Predictor
+HasCrCard,Credit card indicator,Predictor
+IsActiveMember,Active member indicator,Predictor
+EstimatedSalary,Estimated salary,Predictor
+Exited,Exited (1) or retained (0),Target
